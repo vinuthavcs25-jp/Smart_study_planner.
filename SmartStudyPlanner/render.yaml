@@ -1,8 +1,0 @@
-
-services:
-  - type: web
-    name: studybloom
-    runtime: docker
-    plan: free
-    dockerfilePath: ./Dockerfile
-    dockerContext: .
